@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedFirdavs International Hospital — Your Health, Our Priority</title>
+  <meta name="description" content="MedFirdavs International Hospital: modern diagnostics, 15 specialized departments, multilingual care, and online appointment booking." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+  <!-- Loading Animation -->
+  <div class="page-loader" id="page-loader">
+    <div class="loader-pulse">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+    </div>
+    <span style="font-weight:700; color:var(--navy-800); font-size:0.95rem;">MedFirdavs International Hospital</span>
+  </div>
+
+  <!-- Navbar Mount -->
+  <div id="site-navbar"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/hero-hospital.svg" alt="MedFirdavs International Hospital" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill" data-i18n="heroBadge">JCI-Standard International Care • 24/7 Emergency</div>
+        <h1 data-i18n="heroTitle">Your Health, Our Priority</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          MedFirdavs International Hospital delivers world-class diagnostics, compassionate specialists, and advanced surgical care in a calm, patient-centered environment.
+        </p>
+        <div class="hero-cta">
+          <a href="pages/appointments.html" class="btn btn-green btn-lg" data-i18n="heroBtnBook">Book an Appointment</a>
+          <a href="pages/departments.html" class="btn btn-outline-light btn-lg" data-i18n="heroBtnServices">Explore Our Services</a>
+        </div>
+        <div class="hero-trust">
+          <span>✓ <em style="font-style:normal;" data-i18n="heroTrust1">120+ Board-Certified Specialists</em></span>
+          <span>✓ <em style="font-style:normal;" data-i18n="heroTrust2">15 Specialized Departments</em></span>
+          <span>✓ <em style="font-style:normal;" data-i18n="heroTrust3">Multilingual Patient Support</em></span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="images/about-hospital.svg" alt="Modern Hospital Atrium" class="hero-card-img" />
+        <h3 data-i18n="heroCardTitle">24/7 Clinical Excellence</h3>
+        <p style="font-size:0.9rem; color:var(--text-secondary); margin-top:4px;" data-i18n="heroCardSub">Same-day diagnostics & digital appointment scheduling</p>
+        <div class="hero-card-stats">
+          <div class="mini-stat">
+            <strong data-i18n="heroCardStat1Val">&lt; 12 min</strong>
+            <span data-i18n="heroCardStat1Label">Avg. Wait Time</span>
+          </div>
+          <div class="mini-stat" style="background:var(--green-50); border-color:var(--green-100);">
+            <strong data-i18n="heroCardStat2Val">99.2%</strong>
+            <span data-i18n="heroCardStat2Label">Patient Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Strip -->
+  <section class="stats-strip">
+    <div class="container">
+      <div class="stats-card reveal">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" data-count="125" data-suffix="+">125+</div>
+            <div class="stat-label" data-i18n="statDoctors">Specialist Doctors</div>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon green">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" data-count="85000" data-suffix="+">85,000+</div>
+            <div class="stat-label" data-i18n="statPatients">Patients Treated</div>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" data-count="15" data-suffix="">15</div>
+            <div class="stat-label" data-i18n="statDepartments">Medical Departments</div>
+          </div>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon green">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+          </div>
+          <div>
+            <div class="stat-value" data-count="25" data-suffix="+">25+</div>
+            <div class="stat-label" data-i18n="statExperience">Years of Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Medical Services -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge" data-i18n="servicesBadge">Centers of Excellence</span>
+        <h2 class="section-title" data-i18n="servicesTitle">Featured Medical Services</h2>
+        <p class="section-subtitle" data-i18n="servicesSub">Comprehensive clinical programs led by internationally trained specialists using evidence-based medicine.</p>
+      </div>
+      <div class="grid grid-3 reveal" id="featured-services-grid"></div>
+      <div class="text-center mt-4">
+        <a href="pages/departments.html" class="btn btn-navy btn-lg" data-i18n="btnViewAllDepts">View All 15 Departments</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Doctors Section -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge green" data-i18n="doctorsBadge">Medical Leadership</span>
+        <h2 class="section-title" data-i18n="doctorsTitle">Our Best Doctors</h2>
+        <p class="section-subtitle" data-i18n="doctorsSub">Dedicated physicians combining decades of clinical experience with compassionate patient care.</p>
+      </div>
+      <div class="grid grid-4 reveal" id="best-doctors-grid"></div>
+      <div class="text-center mt-4">
+        <a href="pages/doctors.html" class="btn btn-outline btn-lg" data-i18n="btnViewAllDoctors">Meet All Doctors</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities & Modern Equipment Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge" data-i18n="facilitiesBadge">Modern Infrastructure</span>
+        <h2 class="section-title" data-i18n="facilitiesTitle">Hospital Facilities & Modern Equipment</h2>
+        <p class="section-subtitle" data-i18n="facilitiesSub">Engineered for diagnostic precision, surgical safety, and restorative patient comfort.</p>
+      </div>
+      <div class="grid grid-2 reveal">
+        <article class="card">
+          <div class="card-media" style="height:230px;"><img src="images/facility-mri.svg" alt="3.0 Tesla MRI Suite" loading="lazy" /></div>
+          <div class="card-body">
+            <h3 class="card-title" data-i18n="fac1Title">3.0 Tesla MRI & CT Imaging Suite</h3>
+            <p class="card-text" data-i18n="fac1Desc">High-resolution, low-radiation diagnostic imaging for rapid neurological, cardiac, and orthopedic evaluations.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="height:230px;"><img src="images/facility-surgery.svg" alt="Hybrid Robotic Operating Theater" loading="lazy" /></div>
+          <div class="card-body">
+            <h3 class="card-title" data-i18n="fac2Title">Hybrid Robotic Operating Theaters</h3>
+            <p class="card-text" data-i18n="fac2Desc">Minimally invasive surgical suites equipped with laminar airflow and real-time intraoperative navigation.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="height:230px;"><img src="images/facility-lab.svg" alt="Automated Clinical Lab" loading="lazy" /></div>
+          <div class="card-body">
+            <h3 class="card-title" data-i18n="fac3Title">Automated Clinical Diagnostics Lab</h3>
+            <p class="card-text" data-i18n="fac3Desc">Rapid hematology, molecular PCR, and pathology testing with verified digital reporting.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media" style="height:230px;"><img src="images/facility-icu.svg" alt="Private ICU & Recovery Suites" loading="lazy" /></div>
+          <div class="card-body">
+            <h3 class="card-title" data-i18n="fac4Title">Private ICU & Recovery Suites</h3>
+            <p class="card-text" data-i18n="fac4Desc">Continuous telemetry monitoring with quiet, daylight-filled private recovery environments.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patient Testimonials -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge green" data-i18n="testimonialsBadge">Patient Stories</span>
+        <h2 class="section-title" data-i18n="testimonialsTitle">Patient Testimonials</h2>
+        <p class="section-subtitle" data-i18n="testimonialsSub">Real experiences shared by patients and families cared for at MedFirdavs.</p>
+      </div>
+      <div class="grid grid-3 reveal" id="testimonials-grid"></div>
+    </div>
+  </section>
+
+  <!-- Emergency Contact Section -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="emergency-banner reveal">
+        <div>
+          <span class="section-badge green" style="background:rgba(16,185,129,0.2); color:#a7f3d0;" data-i18n="emergencyBadge">24/7 Rapid Response</span>
+          <h2 data-i18n="emergencyTitle">Need Urgent Medical Assistance?</h2>
+          <p data-i18n="emergencyDesc">Our trauma and emergency medicine specialists are ready around the clock with ambulance dispatch and triage support.</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:14px; align-items:flex-start;">
+          <div class="emergency-phone">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <span style="font-size:0.8rem; color:#bfdbfe;" data-i18n="emergencyHotlineLabel">24/7 Emergency Hotline</span>
+              <strong>+998 (71) 200-03-03</strong>
+            </div>
+          </div>
+          <a href="pages/contact.html" class="btn btn-green" data-i18n="emergencyBtn">Contact Emergency Team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Mount -->
+  <div id="site-footer"></div>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/data.js"></script>
+  <script src="script.js"></script>
+  <script src="assets/home.js"></script>
+</body>
+</html>

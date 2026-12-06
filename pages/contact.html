@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — MedFirdavs International Hospital</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader"><div class="loader-pulse">+</div></div>
+  <div id="site-navbar"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="contactPageTitle">Contact & Hospital Locations</h1>
+      <p data-i18n="contactPageSub">Reach our international patient desk, schedule diagnostics, or send a general inquiry.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:start; gap:30px;">
+        <div class="panel">
+          <h2 class="mb-3" data-i18n="sendMessage">Send Inquiry</h2>
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" data-i18n="firstName">First Name</label>
+                <input type="text" class="form-control" id="c-name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="email">Email Address</label>
+                <input type="email" class="form-control" id="c-email" required />
+              </div>
+              <div class="form-group full">
+                <label class="form-label" data-i18n="subjectLabel">Subject</label>
+                <input type="text" class="form-control" id="c-subject" required />
+              </div>
+              <div class="form-group full">
+                <label class="form-label" data-i18n="additionalMsg">Message</label>
+                <textarea class="form-control" id="c-msg" required></textarea>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary mt-3" data-i18n="sendMessage">Send Inquiry</button>
+          </form>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div class="panel">
+            <h3 class="mb-2" data-i18n="footerContact">Contact & Location</h3>
+            <p class="text-muted mb-2" data-i18n="footerAddress">48 Amir Temur Medical Avenue, Tashkent 100084</p>
+            <p class="mb-1"><strong>24/7 Hotline:</strong> +998 (71) 200-03-03</p>
+            <p class="mb-1"><strong>Email:</strong> info@medfirdavs.org</p>
+            <p class="text-muted" data-i18n="footerHours">Open 24/7 • Outpatient: Mon–Sat 08:00–20:00</p>
+          </div>
+          <div class="emergency-banner" style="padding:28px;">
+            <div>
+              <span class="section-badge green" style="background:rgba(16,185,129,0.2); color:#a7f3d0;" data-i18n="emergencyBadge">24/7 Rapid Response</span>
+              <h3 style="color:#fff; margin-bottom:8px;" data-i18n="emergencyTitle">Need Urgent Medical Assistance?</h3>
+              <strong style="font-size:1.3rem; color:#6ee7b7;">+998 (71) 200-03-03</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/data.js"></script>
+  <script src="../script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        window.MedStore.saveContactMessage({
+          name: document.getElementById('c-name').value.trim(),
+          email: document.getElementById('c-email').value.trim(),
+          subject: document.getElementById('c-subject').value.trim(),
+          message: document.getElementById('c-msg').value.trim()
+        });
+        e.target.reset();
+        window.MedApp.showToast(window.MedApp.t('messageSentToast'), 'success');
+      });
+    });
+  </script>
+</body>
+</html>

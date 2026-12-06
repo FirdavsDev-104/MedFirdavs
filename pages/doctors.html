@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctors Directory — MedFirdavs International Hospital</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader"><div class="loader-pulse">+</div></div>
+  <div id="site-navbar"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="doctorsPageTitle">Our Medical Specialists</h1>
+      <p data-i18n="doctorsPageSub">Search by doctor name or medical specialty and book your consultation online.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="doctor-search" data-i18n-placeholder="doctorSearchPlaceholder" placeholder="Search doctors by name or specialty..." />
+          </div>
+          <select id="doctor-specialty-filter" class="form-control" style="max-width:260px;"></select>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="doctors-grid"></div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/data.js"></script>
+  <script src="../script.js"></script>
+  <script src="../assets/doctors.js"></script>
+</body>
+</html>

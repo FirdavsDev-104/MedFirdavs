@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="d_dept-cardiology.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="300" fill="url(#d_dept-cardiology.svg)"/>
+  <circle cx="110" cy="70" r="90" fill="#0284c7" opacity="0.08"/>
+  <circle cx="500" cy="240" r="110" fill="#ef4444" opacity="0.09"/>
+  <path d="M40 240 Q180 180 300 220 T560 190" fill="none" stroke="#0284c7" stroke-width="2" opacity="0.18"/>
+  <path d="M300 220 C250 175 200 120 240 85 C270 60 295 85 300 100 C305 85 330 60 360 85 C400 120 350 175 300 220 Z" fill="#ef4444" opacity="0.9"/><path d="M210 155 L265 155 L280 125 L296 182 L312 136 L325 155 L390 155" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+</svg>

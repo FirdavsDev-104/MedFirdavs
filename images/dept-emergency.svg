@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="d_dept-emergency.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="300" fill="url(#d_dept-emergency.svg)"/>
+  <circle cx="110" cy="70" r="90" fill="#e11d48" opacity="0.08"/>
+  <circle cx="500" cy="240" r="110" fill="#0a2540" opacity="0.09"/>
+  <path d="M40 240 Q180 180 300 220 T560 190" fill="none" stroke="#e11d48" stroke-width="2" opacity="0.18"/>
+  <rect x="230" y="80" width="140" height="140" rx="28" fill="#e11d48"/><rect x="285" y="105" width="30" height="90" rx="6" fill="#ffffff"/><rect x="255" y="135" width="90" height="30" rx="6" fill="#ffffff"/>
+</svg>

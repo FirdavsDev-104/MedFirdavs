@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patient Portal — MedFirdavs International Hospital</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader"><div class="loader-pulse">+</div></div>
+  <div id="site-navbar"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="portalTitle">Patient Portal</h1>
+      <p data-i18n="portalSub">Sign in to view your scheduled appointments, check confirmation status, and manage bookings.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Auth View -->
+      <div id="portal-auth-view" style="max-width:560px; margin-inline:auto;">
+        <div class="panel">
+          <div class="tabs-bar">
+            <button type="button" class="tab-btn active" id="tab-login" data-i18n="loginTab">Patient Login</button>
+            <button type="button" class="tab-btn" id="tab-register" data-i18n="registerTab">Create Patient Account</button>
+          </div>
+
+          <form id="patient-login-form">
+            <div class="form-group mb-2">
+              <label class="form-label" data-i18n="email">Email Address</label>
+              <input type="email" class="form-control" id="login-email" required />
+            </div>
+            <div class="form-group mb-3">
+              <label class="form-label" data-i18n="passwordLabel">Password</label>
+              <input type="password" class="form-control" id="login-password" required />
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="loginBtn">Sign In</button>
+            <button type="button" class="btn btn-outline mt-2" id="demo-patient-fill" style="width:100%;" data-i18n="demoQuickFill">Use Demo Patient Account</button>
+          </form>
+
+          <form id="patient-register-form" class="hidden">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" data-i18n="firstName">First Name</label>
+                <input type="text" class="form-control" id="reg-fname" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="lastName">Last Name</label>
+                <input type="text" class="form-control" id="reg-lname" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="phone">Phone Number</label>
+                <input type="tel" class="form-control" id="reg-phone" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="email">Email Address</label>
+                <input type="email" class="form-control" id="reg-email" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="dob">Date of Birth</label>
+                <input type="date" class="form-control" id="reg-dob" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="gender">Gender</label>
+                <select class="form-control" id="reg-gender" required>
+                  <option value="male" data-i18n="male">Male</option>
+                  <option value="female" data-i18n="female">Female</option>
+                  <option value="other" data-i18n="other">Prefer not to say</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label class="form-label" data-i18n="passwordLabel">Password</label>
+                <input type="password" class="form-control" id="reg-password" required />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-green mt-3" style="width:100%;" data-i18n="registerBtn">Create Account</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Logged-in Patient Dashboard -->
+      <div id="portal-dash-view" class="hidden">
+        <div class="panel mb-3" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px;">
+          <div>
+            <h2 id="patient-welcome-name"></h2>
+            <p class="text-muted" id="patient-welcome-meta" style="font-size:0.92rem;"></p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="appointments.html" class="btn btn-green btn-sm" data-i18n="heroBtnBook">Book an Appointment</a>
+            <button type="button" class="btn btn-outline btn-sm" id="patient-logout-btn" data-i18n="logoutBtn">Sign Out</button>
+          </div>
+        </div>
+
+        <h3 class="mb-2" data-i18n="myAppointments">My Scheduled Appointments</h3>
+        <div id="patient-appts-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/data.js"></script>
+  <script src="../script.js"></script>
+  <script src="../assets/patient-portal.js"></script>
+</body>
+</html>

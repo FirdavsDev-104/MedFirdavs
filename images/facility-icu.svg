@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#f8fbfe"/>
+  <!-- Large sunlit window -->
+  <rect x="440" y="45" width="300" height="230" rx="14" fill="#bae6fd" stroke="#ffffff" stroke-width="8"/>
+  <line x1="590" y1="45" x2="590" y2="275" stroke="#ffffff" stroke-width="6"/>
+  <rect x="0" y="370" width="800" height="130" fill="#e2ecf5"/>
+  <!-- Headwall panel -->
+  <rect x="65" y="120" width="320" height="250" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2"/>
+  <!-- Telemetry screen -->
+  <rect x="95" y="145" width="150" height="92" rx="10" fill="#0a2540"/>
+  <path d="M110 190 L145 190 L156 168 L168 212 L180 175 L192 190 L230 190" fill="none" stroke="#10b981" stroke-width="3"/>
+  <!-- IV Stand -->
+  <line x1="650" y1="130" x2="650" y2="395" stroke="#64748b" stroke-width="6"/>
+  <rect x="634" y="135" width="32" height="48" rx="8" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+  <!-- Medical Bed -->
+  <rect x="190" y="290" width="390" height="72" rx="16" fill="#ffffff" stroke="#cbd9e6" stroke-width="3"/>
+  <rect x="180" y="250" width="26" height="145" rx="8" fill="#0a2540"/>
+  <rect x="565" y="280" width="24" height="115" rx="8" fill="#0a2540"/>
+  <rect x="210" y="275" width="110" height="28" rx="10" fill="#e0f2fe"/>
+  <rect x="315" y="285" width="250" height="48" rx="10" fill="#10b981" opacity="0.88"/>
+</svg>

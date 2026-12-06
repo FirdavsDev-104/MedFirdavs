@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071d36"/>
+      <stop offset="55%" stop-color="#0f3a60"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="facade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2ecf5"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <rect width="1200" height="700" fill="url(#sunGlow)"/>
+  <!-- Soft clouds / architectural horizon -->
+  <circle cx="940" cy="150" r="140" fill="#7dd3fc" opacity="0.16"/>
+  <circle cx="240" cy="180" r="180" fill="#10b981" opacity="0.1"/>
+  <!-- Ground & plaza -->
+  <rect x="0" y="540" width="1200" height="160" fill="#06192e"/>
+  <path d="M0 540 L1200 540 L1200 580 L0 580 Z" fill="#0d2c4a"/>
+  <!-- Left Wing -->
+  <rect x="110" y="250" width="290" height="290" rx="12" fill="url(#facade)"/>
+  <rect x="130" y="280" width="250" height="220" rx="8" fill="#1e3a5f" opacity="0.14"/>
+  <!-- Left Windows -->
+  <g fill="url(#glass)">
+    <rect x="140" y="290" width="52" height="44" rx="4"/><rect x="206" y="290" width="52" height="44" rx="4"/><rect x="272" y="290" width="52" height="44" rx="4"/><rect x="338" y="290" width="32" height="44" rx="4"/>
+    <rect x="140" y="352" width="52" height="44" rx="4"/><rect x="206" y="352" width="52" height="44" rx="4"/><rect x="272" y="352" width="52" height="44" rx="4"/><rect x="338" y="352" width="32" height="44" rx="4"/>
+    <rect x="140" y="414" width="52" height="44" rx="4"/><rect x="206" y="414" width="52" height="44" rx="4"/><rect x="272" y="414" width="52" height="44" rx="4"/><rect x="338" y="414" width="32" height="44" rx="4"/>
+  </g>
+  <!-- Right Wing -->
+  <rect x="800" y="220" width="290" height="320" rx="12" fill="url(#facade)"/>
+  <g fill="url(#glass)">
+    <rect x="830" y="260" width="54" height="48" rx="4"/><rect x="900" y="260" width="54" height="48" rx="4"/><rect x="970" y="260" width="54" height="48" rx="4"/>
+    <rect x="830" y="326" width="54" height="48" rx="4"/><rect x="900" y="326" width="54" height="48" rx="4"/><rect x="970" y="326" width="54" height="48" rx="4"/>
+    <rect x="830" y="392" width="54" height="48" rx="4"/><rect x="900" y="392" width="54" height="48" rx="4"/><rect x="970" y="392" width="54" height="48" rx="4"/>
+  </g>
+  <!-- Main Center Atrium Tower -->
+  <rect x="370" y="130" width="460" height="410" rx="18" fill="#ffffff"/>
+  <rect x="394" y="160" width="412" height="330" rx="12" fill="url(#glass)"/>
+  <!-- Structural mullions -->
+  <g stroke="#ffffff" stroke-width="5" opacity="0.75">
+    <line x1="476" y1="160" x2="476" y2="490"/>
+    <line x1="558" y1="160" x2="558" y2="490"/>
+    <line x1="640" y1="160" x2="640" y2="490"/>
+    <line x1="722" y1="160" x2="722" y2="490"/>
+    <line x1="394" y1="240" x2="806" y2="240"/>
+    <line x1="394" y1="320" x2="806" y2="320"/>
+    <line x1="394" y1="400" x2="806" y2="400"/>
+  </g>
+  <!-- Medical Cross Emblem on Roof Crown -->
+  <rect x="556" y="76" width="88" height="88" rx="22" fill="#0a2540" stroke="#38bdf8" stroke-width="4"/>
+  <rect x="590" y="96" width="20" height="48" rx="4" fill="#10b981"/>
+  <rect x="576" y="110" width="48" height="20" rx="4" fill="#10b981"/>
+  <!-- Entrance Canopy -->
+  <path d="M440 475 L760 475 L785 505 L415 505 Z" fill="#0a2540"/>
+  <rect x="520" y="490" width="160" height="50" rx="6" fill="#0284c7" opacity="0.85"/>
+  <rect x="580" y="495" width="40" height="45" fill="#e0f2fe"/>
+  <!-- Landscaped Medical Park Trees -->
+  <circle cx="90" cy="515" r="46" fill="#059669"/>
+  <circle cx="150" cy="525" r="34" fill="#10b981"/>
+  <circle cx="1050" cy="522" r="36" fill="#10b981"/>
+  <circle cx="1115" cy="512" r="48" fill="#059669"/>
+  <!-- Subtle ECG pulse line overlay -->
+  <path d="M40 620 L430 620 L455 590 L478 650 L504 568 L530 645 L552 620 L1160 620" fill="none" stroke="#10b981" stroke-width="3" opacity="0.55"/>
+</svg>

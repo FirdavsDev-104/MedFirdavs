@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="d_dept-dentistry.svg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="300" fill="url(#d_dept-dentistry.svg)"/>
+  <circle cx="110" cy="70" r="90" fill="#0284c7" opacity="0.08"/>
+  <circle cx="500" cy="240" r="110" fill="#10b981" opacity="0.09"/>
+  <path d="M40 240 Q180 180 300 220 T560 190" fill="none" stroke="#0284c7" stroke-width="2" opacity="0.18"/>
+  <path d="M260 90 Q300 78 340 90 Q365 110 350 160 L338 225 Q324 230 315 185 Q300 170 285 185 Q276 230 262 225 L250 160 Q235 110 260 90 Z" fill="#ffffff" stroke="#0284c7" stroke-width="6"/>
+</svg>

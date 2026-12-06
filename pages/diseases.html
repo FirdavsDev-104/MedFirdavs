@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diseases & Conditions — MedFirdavs International Hospital</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <div class="page-loader" id="page-loader"><div class="loader-pulse">+</div></div>
+  <div id="site-navbar"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1 data-i18n="diseasesPageTitle">Diseases & Conditions Directory</h1>
+      <p data-i18n="diseasesPageSub">Reliable, educational health information organized by medical system to help you prepare for your doctor visit.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Educational Medical Disclaimer -->
+      <div class="notice-box warning mb-3">
+        <span style="flex-shrink:0; margin-top:2px;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </span>
+        <div>
+          <strong data-i18n="medicalDisclaimerTitle">Educational Medical Notice</strong>
+          <p style="margin-top:4px; font-size:0.9rem;" data-i18n="medicalDisclaimerText">
+            All medical information in this directory is strictly educational, reviewed for clinical accuracy, and must not replace a professional medical diagnosis or emergency care. Always consult a qualified physician regarding symptoms or treatment.
+          </p>
+        </div>
+      </div>
+
+      <!-- Search & Category Filters -->
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="disease-search" data-i18n-placeholder="diseaseSearchPlaceholder" placeholder="Search diseases, symptoms, or conditions..." />
+          </div>
+        </div>
+        <div class="filter-pills" id="disease-category-pills"></div>
+      </div>
+
+      <div class="grid grid-3" id="diseases-grid"></div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/diseases-data.js"></script>
+  <script src="../script.js"></script>
+  <script src="../assets/diseases.js"></script>
+</body>
+</html>
